@@ -1,0 +1,4 @@
+participant_id	sessions	tasks
+sub-001	ses-01 ses-02 ses-03	activemotor passivemotor motorimagery nback nbackarithmetic mentalarithmetic full
+sub-002	ses-01 ses-02 ses-03	activemotor passivemotor motorimagery nback nbackarithmetic mentalarithmetic full
+sub-003	ses-01 ses-02 ses-03	activemotor passivemotor motorimagery nback nbackarithmetic mentalarithmetic full

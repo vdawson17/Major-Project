@@ -1,0 +1,56 @@
+# ============================================================
+# .gitignore — DeepPrep HPC Deployment Project
+# ============================================================
+
+# --- Neuroimaging data (never commit raw data) ---
+*.nii
+*.nii.gz
+*.mgz
+*.img
+*.hdr
+*.edf
+*.snirf
+*.tsv.gz
+
+# --- Large subject data folders ---
+# NOTE: data/bids_sample/dataset_description.json and participants.tsv
+#       ARE committed. Subject folders are excluded below.
+data/bids_sample/sub-*/
+data/sample_outputs/
+
+# --- Singularity image files (too large for GitHub) ---
+*.sif
+*.img
+
+# --- FreeSurfer license (personal — never commit) ---
+freesurfer_license.txt
+license.txt
+
+# --- Working directories ---
+work/
+tmp/
+scratch/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- Log files (selectively tracked) ---
+# logs/bids_validation.txt and logs/dataset_summary.txt ARE committed.
+logs/deepprep_*.out
+logs/deepprep_*.err

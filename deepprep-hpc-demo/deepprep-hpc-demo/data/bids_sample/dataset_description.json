@@ -1,0 +1,18 @@
+{
+  "Name": "Euromov-DHM Multimodal BCI Dataset (Sample - sub-001 to sub-003)",
+  "BIDSVersion": "1.7.0",
+  "DatasetType": "raw",
+  "License": "CC BY 4.0",
+  "Authors": [
+    "Euromov Digital Health in Motion, IMT Ales, Montpellier University"
+  ],
+  "InstitutionName": "Euromov Digital Health in Motion, IMT Ales, Montpellier University",
+  "InstitutionAddress": "700 Av. du Pic Saint-Loup, 34090 Montpellier, France",
+  "DatasetDOI": "10.18112/openneuro.ds004745.v1.0.2",
+  "HowToAcknowledge": "Please cite: Brun L, Carriou V, Rimbert S, et al. (2024). EEG-fNIRS multimodal BCI dataset. OpenNeuro. Dataset ds004745.",
+  "ReferencesAndLinks": [
+    "https://openneuro.org/datasets/ds004745",
+    "https://doi.org/10.18112/openneuro.ds004745.v1.0.2"
+  ],
+  "Description": "Simultaneous EEG and fNIRS recordings during motor, cognitive, and combined tasks. 3 subjects, 3 sessions each, 7 tasks per session. EEG: 32-channel g.Nautilus (250 Hz). fNIRS: Artinis OctAmon 16-channel (10 Hz). Tasks include active/passive motor, motor imagery, n-back, mental arithmetic, and combined paradigms."
+}

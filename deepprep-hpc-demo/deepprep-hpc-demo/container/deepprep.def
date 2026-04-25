@@ -1,0 +1,43 @@
+# ============================================================
+# deepprep.def — Singularity definition file for DeepPrep
+# Build with: singularity build deepprep.sif deepprep.def
+# Or pull:    singularity pull docker://pbfslab/deepprep:24.1.0
+# ============================================================
+
+Bootstrap: docker
+From: pbfslab/deepprep:24.1.0
+
+%labels
+    Author      Vincent Dawson and Isaiah Shavers
+    Version     24.1.0
+    Description DeepPrep neuroimaging preprocessing container for HPC
+
+%environment
+    export FREESURFER_HOME=/opt/freesurfer
+    export PATH=$FREESURFER_HOME/bin:$PATH
+
+%post
+    echo "DeepPrep Singularity image built on $(date)"
+
+%help
+    DeepPrep HPC container — Singularity/Apptainer deployment.
+
+    Basic usage:
+      singularity run --nv deepprep.sif \
+        /path/to/bids \
+        /path/to/output \
+        participant \
+        --participant_label 001 \
+        --fs-license-file /path/to/license.txt
+
+    With bind mounts (recommended for HPC):
+      singularity run --nv \
+        --bind /scratch/$USER/bids:/input:ro \
+        --bind /scratch/$USER/outputs:/output \
+        --bind /scratch/$USER/work:/work \
+        --bind /home/$USER/freesurfer_license.txt:/opt/freesurfer/license.txt:ro \
+        deepprep.sif \
+        /input /output participant \
+        --participant_label 001 \
+        --work_dir /work \
+        --device cuda

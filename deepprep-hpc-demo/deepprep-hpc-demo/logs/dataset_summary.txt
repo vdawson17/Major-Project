@@ -1,0 +1,105 @@
+======================================================================
+DATASET EXPLORATION REPORT
+Euromov-DHM EEG-fNIRS BIDS Dataset (Sample: sub-001–003)
+======================================================================
+
+1. BIDS STRUCTURE SUMMARY
+----------------------------------------
+  sub-001:
+    ses-01/beh: 24 files
+    ses-01/eeg: 28 files
+    ses-01/nirs: 28 files
+    ses-02/beh: 24 files
+    ses-02/eeg: 28 files
+    ses-02/nirs: 28 files
+    ses-03/beh: 20 files
+    ses-03/eeg: 24 files
+    ses-03/nirs: 25 files
+  sub-002:
+    ses-01/beh: 24 files
+    ses-01/eeg: 28 files
+    ses-01/nirs: 28 files
+    ses-02/beh: 24 files
+    ses-02/eeg: 28 files
+    ses-02/nirs: 28 files
+    ses-03/beh: 20 files
+    ses-03/eeg: 24 files
+    ses-03/nirs: 24 files
+  sub-003:
+    ses-01/beh: 22 files
+    ses-01/eeg: 28 files
+    ses-01/nirs: 25 files
+    ses-02/beh: 20 files
+    ses-02/eeg: 24 files
+    ses-02/nirs: 24 files
+    ses-03/beh: 24 files
+    ses-03/eeg: 28 files
+    ses-03/nirs: 28 files
+
+  Total files: 680
+
+2. EEG RECORDING METADATA (ses-01 sample)
+----------------------------------------
+subject session             task  sampling_hz  eeg_channels  duration_s manufacturer     reference
+    001      01      activemotor        250.0            32       216.0        g.tec right earlobe
+    001      01             full        250.0            32       216.0        g.tec right earlobe
+    001      01 mentalarithmetic        250.0            32       216.0        g.tec right earlobe
+    001      01     motorimagery        250.0            32       216.0        g.tec right earlobe
+    001      01            nback        250.0            32       216.0        g.tec right earlobe
+    001      01  nbackarithmetic        250.0            32       216.0        g.tec right earlobe
+    001      01     passivemotor        250.0            32       216.0        g.tec right earlobe
+    002      01      activemotor        250.0            32       216.0        g.tec right earlobe
+    002      01             full        250.0            32       216.0        g.tec right earlobe
+    002      01 mentalarithmetic        250.0            32       216.0        g.tec right earlobe
+    002      01     motorimagery        250.0            32       216.0        g.tec right earlobe
+    002      01            nback        250.0            32       216.0        g.tec right earlobe
+    002      01  nbackarithmetic        250.0            32       216.0        g.tec right earlobe
+    002      01     passivemotor        250.0            32       216.0        g.tec right earlobe
+    003      01      activemotor        250.0            32       216.0        g.tec right earlobe
+    003      01             full        250.0            32       216.0        g.tec right earlobe
+    003      01 mentalarithmetic        250.0            32       216.0        g.tec right earlobe
+    003      01     motorimagery        250.0            32       216.0        g.tec right earlobe
+    003      01            nback        250.0            32       216.0        g.tec right earlobe
+    003      01  nbackarithmetic        250.0            32       216.0        g.tec right earlobe
+    003      01     passivemotor        250.0            32       216.0        g.tec right earlobe
+
+3. fNIRS RECORDING METADATA (ses-01 sample)
+----------------------------------------
+subject session             task  sampling_hz  nirs_channels  sources  detectors  duration_s manufacturer
+    001      01      activemotor           10             16       16          4       215.1      artinis
+    001      01             full           10             16       16          4       215.1      artinis
+    001      01 mentalarithmetic           10             16       16          4       215.1      artinis
+    001      01     motorimagery           10             16       16          4       215.1      artinis
+    001      01            nback           10             16       16          4       215.1      artinis
+    001      01  nbackarithmetic           10             16       16          4       215.1      artinis
+    001      01     passivemotor           10             16       16          4       215.1      artinis
+    002      01      activemotor           10             16       16          4       215.1      artinis
+    002      01             full           10             16       16          4       215.1      artinis
+    002      01 mentalarithmetic           10             16       16          4       215.1      artinis
+    002      01     motorimagery           10             16       16          4       215.1      artinis
+    002      01            nback           10             16       16          4       215.1      artinis
+    002      01  nbackarithmetic           10             16       16          4       215.1      artinis
+    002      01     passivemotor           10             16       16          4       215.1      artinis
+    003      01      activemotor           10             16       16          4       215.1      artinis
+    003      01             full           10             16       16          4       215.1      artinis
+    003      01 mentalarithmetic           10             16       16          4       215.1      artinis
+    003      01     motorimagery           10             16       16          4       215.1      artinis
+    003      01  nbackarithmetic           10             16       16          4       215.1      artinis
+    003      01     passivemotor           10             16       16          4       215.1      artinis
+
+4. TRIAL EVENT COUNTS PER TASK (sub-001, ses-01)
+----------------------------------------
+
+5. KEY OBSERVATIONS
+----------------------------------------
+  - All 3 subjects have 3 longitudinal sessions
+  - 7 tasks recorded per session: activemotor, passivemotor,
+    motorimagery, nback, nbackarithmetic, mentalarithmetic, full
+  - EEG: 32-channel g.Nautilus, ~250 Hz, 10-20 placement
+  - fNIRS: Artinis OctAmon, 16 channels, 10 Hz
+  - Physio: ECG, EMG, Biodex (force), pushbutton triggers
+  - All recording durations: ~216 seconds (~3.6 min per task)
+  - Multimodal synchronization: EEG+fNIRS recorded simultaneously
+  - Potential for containerized pipeline: confirmed BIDS compliant
+
+======================================================================
